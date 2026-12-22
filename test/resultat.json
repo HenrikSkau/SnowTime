@@ -1,0 +1,1493 @@
+{
+ "tidspunkt": "2026-12-22T10:06:29+00:00",
+ "langrenn": {
+  "renn": "Herrer 1,2 km sprintkvalifisering fri, Davos, 2026-12-12",
+  "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52103",
+  "metode": "WebFetch, men først etter WebSearch -> FIS' arrangementsside for Davos (eventid 63004) -> lenken til raceid 52103. Direkte WebFetch som første kall feilet.",
+  "forventet_antall": 101,
+  "hentet_antall": 101,
+  "feilmeldinger": [
+   "{\"error_type\":\"PROVENANCE_REQUIRED\",\"source\":\"target\",\"message\":\"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again.\"}"
+  ],
+  "merknader": [
+   "Siden er en resultatside: radene står i resultatrekkefølge, og FIS-poengene ser ut til å være poeng fra dette rennet, ikke poeng før start.",
+   "Testen viser at resultatsiden kan leses etter rennet. Den viser ikke at startlista kan hentes herfra før start."
+  ],
+  "rader": [
+   {
+    "startnummer": 18,
+    "navn": "HEGGEN Lars",
+    "nasjon": "NOR",
+    "fis_poeng": "0.00",
+    "startet": true
+   },
+   {
+    "startnummer": 1,
+    "navn": "CAROLLO Martino",
+    "nasjon": "ITA",
+    "fis_poeng": "0.08",
+    "startet": true
+   },
+   {
+    "startnummer": 7,
+    "navn": "SCHOONMAKER JC",
+    "nasjon": "USA",
+    "fis_poeng": "1.95",
+    "startet": true
+   },
+   {
+    "startnummer": 5,
+    "navn": "NORTHUG Even",
+    "nasjon": "NOR",
+    "fis_poeng": "3.33",
+    "startet": true
+   },
+   {
+    "startnummer": 10,
+    "navn": "CHANAVAT Lucas",
+    "nasjon": "FRA",
+    "fis_poeng": "4.87",
+    "startet": true
+   },
+   {
+    "startnummer": 6,
+    "navn": "GROND Valerio",
+    "nasjon": "SUI",
+    "fis_poeng": "5.44",
+    "startet": true
+   },
+   {
+    "startnummer": 24,
+    "navn": "VIKE Oskar Opstad",
+    "nasjon": "NOR",
+    "fis_poeng": "5.93",
+    "startet": true
+   },
+   {
+    "startnummer": 2,
+    "navn": "KLAEBO Johannes Hoesflot",
+    "nasjon": "NOR",
+    "fis_poeng": "6.34",
+    "startet": true
+   },
+   {
+    "startnummer": 29,
+    "navn": "OGDEN Ben",
+    "nasjon": "USA",
+    "fis_poeng": "7.31",
+    "startet": true
+   },
+   {
+    "startnummer": 15,
+    "navn": "TUZ Jiri",
+    "nasjon": "CZE",
+    "fis_poeng": "8.12",
+    "startet": true
+   },
+   {
+    "startnummer": 22,
+    "navn": "GRAZ Davide",
+    "nasjon": "ITA",
+    "fis_poeng": "8.69",
+    "startet": true
+   },
+   {
+    "startnummer": 23,
+    "navn": "RIEBLI Janik",
+    "nasjon": "SUI",
+    "fis_poeng": "10.56",
+    "startet": true
+   },
+   {
+    "startnummer": 19,
+    "navn": "LIEKARI Emil",
+    "nasjon": "FIN",
+    "fis_poeng": "11.78",
+    "startet": true
+   },
+   {
+    "startnummer": 28,
+    "navn": "AMUNDSEN Harald Oestberg",
+    "nasjon": "NOR",
+    "fis_poeng": "12.02",
+    "startet": true
+   },
+   {
+    "startnummer": 3,
+    "navn": "HELLWEGER Michael",
+    "nasjon": "ITA",
+    "fis_poeng": "12.02",
+    "startet": true
+   },
+   {
+    "startnummer": 27,
+    "navn": "SCHUMACHER Gus",
+    "nasjon": "USA",
+    "fis_poeng": "13.48",
+    "startet": true
+   },
+   {
+    "startnummer": 31,
+    "navn": "SKARI Filip",
+    "nasjon": "NOR",
+    "fis_poeng": "14.13",
+    "startet": true
+   },
+   {
+    "startnummer": 16,
+    "navn": "CHAPPAZ Jules",
+    "nasjon": "FRA",
+    "fis_poeng": "16.49",
+    "startet": true
+   },
+   {
+    "startnummer": 26,
+    "navn": "ALDER Roman",
+    "nasjon": "SUI",
+    "fis_poeng": "17.95",
+    "startet": true
+   },
+   {
+    "startnummer": 12,
+    "navn": "PUEYO Jaume",
+    "nasjon": "ESP",
+    "fis_poeng": "18.11",
+    "startet": true
+   },
+   {
+    "startnummer": 4,
+    "navn": "STOELBEN Jan",
+    "nasjon": "GER",
+    "fis_poeng": "18.27",
+    "startet": true
+   },
+   {
+    "startnummer": 8,
+    "navn": "MOCELLINI Simone",
+    "nasjon": "ITA",
+    "fis_poeng": "18.84",
+    "startet": true
+   },
+   {
+    "startnummer": 13,
+    "navn": "NAEFF Noe",
+    "nasjon": "SUI",
+    "fis_poeng": "22.50",
+    "startet": true
+   },
+   {
+    "startnummer": 20,
+    "navn": "DANIELSSON Emil",
+    "nasjon": "SWE",
+    "fis_poeng": "24.20",
+    "startet": true
+   },
+   {
+    "startnummer": 73,
+    "navn": "GRALL-JOHNSON Pierre",
+    "nasjon": "CAN",
+    "fis_poeng": "27.53",
+    "startet": true
+   },
+   {
+    "startnummer": 82,
+    "navn": "GERTSCH Nolan",
+    "nasjon": "SUI",
+    "fis_poeng": "28.18",
+    "startet": true
+   },
+   {
+    "startnummer": 41,
+    "navn": "NAEFF Isai",
+    "nasjon": "SUI",
+    "fis_poeng": "29.32",
+    "startet": true
+   },
+   {
+    "startnummer": 14,
+    "navn": "ERSSON George",
+    "nasjon": "SWE",
+    "fis_poeng": "29.73",
+    "startet": true
+   },
+   {
+    "startnummer": 50,
+    "navn": "COLELL PANTEBRE Marc",
+    "nasjon": "ESP",
+    "fis_poeng": "29.89",
+    "startet": true
+   },
+   {
+    "startnummer": 38,
+    "navn": "GRATE Marcus",
+    "nasjon": "SWE",
+    "fis_poeng": "30.05",
+    "startet": true
+   },
+   {
+    "startnummer": 17,
+    "navn": "MAKI Joni",
+    "nasjon": "FIN",
+    "fis_poeng": "30.86",
+    "startet": true
+   },
+   {
+    "startnummer": 21,
+    "navn": "ANGER Edvin",
+    "nasjon": "SWE",
+    "fis_poeng": "30.94",
+    "startet": true
+   },
+   {
+    "startnummer": 55,
+    "navn": "TICCO Giovanni",
+    "nasjon": "ITA",
+    "fis_poeng": "33.54",
+    "startet": true
+   },
+   {
+    "startnummer": 60,
+    "navn": "SAVARY Antonin",
+    "nasjon": "SUI",
+    "fis_poeng": "33.54",
+    "startet": true
+   },
+   {
+    "startnummer": 25,
+    "navn": "MOILANEN Niilo",
+    "nasjon": "FIN",
+    "fis_poeng": "34.19",
+    "startet": true
+   },
+   {
+    "startnummer": 99,
+    "navn": "BURY Dominik",
+    "nasjon": "POL",
+    "fis_poeng": "34.60",
+    "startet": true
+   },
+   {
+    "startnummer": 46,
+    "navn": "MICHELSEN Even Solem",
+    "nasjon": "NOR",
+    "fis_poeng": "35.01",
+    "startet": true
+   },
+   {
+    "startnummer": 72,
+    "navn": "RODIONOV Nikita",
+    "nasjon": "AIN",
+    "fis_poeng": "35.49",
+    "startet": true
+   },
+   {
+    "startnummer": 9,
+    "navn": "YOUNG Jack",
+    "nasjon": "USA",
+    "fis_poeng": "36.71",
+    "startet": true
+   },
+   {
+    "startnummer": 11,
+    "navn": "EVENSEN Ansgar",
+    "nasjon": "NOR",
+    "fis_poeng": "37.28",
+    "startet": true
+   },
+   {
+    "startnummer": 40,
+    "navn": "BOURDIN Remi",
+    "nasjon": "FRA",
+    "fis_poeng": "42.40",
+    "startet": true
+   },
+   {
+    "startnummer": 79,
+    "navn": "REDMAN Finn",
+    "nasjon": "CAN",
+    "fis_poeng": "42.48",
+    "startet": true
+   },
+   {
+    "startnummer": 34,
+    "navn": "MOSER Benjamin",
+    "nasjon": "AUT",
+    "fis_poeng": "43.45",
+    "startet": true
+   },
+   {
+    "startnummer": 65,
+    "navn": "HAUSER Silvan",
+    "nasjon": "SUI",
+    "fis_poeng": "44.26",
+    "startet": true
+   },
+   {
+    "startnummer": 66,
+    "navn": "STEIGER Niclas",
+    "nasjon": "SUI",
+    "fis_poeng": "44.67",
+    "startet": true
+   },
+   {
+    "startnummer": 51,
+    "navn": "CRV Vili",
+    "nasjon": "SLO",
+    "fis_poeng": "44.99",
+    "startet": true
+   },
+   {
+    "startnummer": 30,
+    "navn": "GRAHN Anton",
+    "nasjon": "SWE",
+    "fis_poeng": "45.73",
+    "startet": true
+   },
+   {
+    "startnummer": 33,
+    "navn": "BARP Elia",
+    "nasjon": "ITA",
+    "fis_poeng": "47.76",
+    "startet": true
+   },
+   {
+    "startnummer": 71,
+    "navn": "PILCH Dawid",
+    "nasjon": "POL",
+    "fis_poeng": "50.52",
+    "startet": true
+   },
+   {
+    "startnummer": 35,
+    "navn": "SCHELY Theo",
+    "nasjon": "FRA",
+    "fis_poeng": "51.01",
+    "startet": true
+   },
+   {
+    "startnummer": 63,
+    "navn": "JAYNE Zachary",
+    "nasjon": "USA",
+    "fis_poeng": "51.25",
+    "startet": true
+   },
+   {
+    "startnummer": 64,
+    "navn": "CULLET CALDERINI Victor",
+    "nasjon": "FRA",
+    "fis_poeng": "51.25",
+    "startet": true
+   },
+   {
+    "startnummer": 36,
+    "navn": "MRKONJIC Lukas",
+    "nasjon": "AUT",
+    "fis_poeng": "51.74",
+    "startet": true
+   },
+   {
+    "startnummer": 43,
+    "navn": "HAARALA Juuso",
+    "nasjon": "FIN",
+    "fis_poeng": "52.22",
+    "startet": true
+   },
+   {
+    "startnummer": 37,
+    "navn": "BOLGER Kevin",
+    "nasjon": "USA",
+    "fis_poeng": "52.87",
+    "startet": true
+   },
+   {
+    "startnummer": 52,
+    "navn": "YOUNG Andrew",
+    "nasjon": "GBR",
+    "fis_poeng": "52.87",
+    "startet": true
+   },
+   {
+    "startnummer": 58,
+    "navn": "VIGANTS Raimo",
+    "nasjon": "LAT",
+    "fis_poeng": "54.42",
+    "startet": true
+   },
+   {
+    "startnummer": 49,
+    "navn": "ENGEL Erik",
+    "nasjon": "AUT",
+    "fis_poeng": "57.42",
+    "startet": true
+   },
+   {
+    "startnummer": 62,
+    "navn": "HINDS Peter",
+    "nasjon": "SVK",
+    "fis_poeng": "57.58",
+    "startet": true
+   },
+   {
+    "startnummer": 54,
+    "navn": "DREMLJUGA Karl Sebastian",
+    "nasjon": "EST",
+    "fis_poeng": "57.99",
+    "startet": true
+   },
+   {
+    "startnummer": 48,
+    "navn": "MELNITS Ike",
+    "nasjon": "FIN",
+    "fis_poeng": "58.07",
+    "startet": true
+   },
+   {
+    "startnummer": 100,
+    "navn": "OSIPOV Vladislav",
+    "nasjon": "AIN",
+    "fis_poeng": "60.10",
+    "startet": true
+   },
+   {
+    "startnummer": 57,
+    "navn": "VIK Lars Young",
+    "nasjon": "AUS",
+    "fis_poeng": "61.64",
+    "startet": true
+   },
+   {
+    "startnummer": 69,
+    "navn": "SAULITIS Niks",
+    "nasjon": "LAT",
+    "fis_poeng": "62.86",
+    "startet": true
+   },
+   {
+    "startnummer": 44,
+    "navn": "KOROSTELEV Savelii",
+    "nasjon": "AIN",
+    "fis_poeng": "67.82",
+    "startet": true
+   },
+   {
+    "startnummer": 39,
+    "navn": "STERN Nejc",
+    "nasjon": "SLO",
+    "fis_poeng": "69.93",
+    "startet": true
+   },
+   {
+    "startnummer": 59,
+    "navn": "BURY Kamil",
+    "nasjon": "POL",
+    "fis_poeng": "71.96",
+    "startet": true
+   },
+   {
+    "startnummer": 56,
+    "navn": "HIMMA Martin",
+    "nasjon": "EST",
+    "fis_poeng": "72.37",
+    "startet": true
+   },
+   {
+    "startnummer": 77,
+    "navn": "BAESSLER Yanick",
+    "nasjon": "SUI",
+    "fis_poeng": "72.37",
+    "startet": true
+   },
+   {
+    "startnummer": 61,
+    "navn": "KAPARKALEJS Lauris",
+    "nasjon": "LAT",
+    "fis_poeng": "72.77",
+    "startet": true
+   },
+   {
+    "startnummer": 76,
+    "navn": "PESTA David",
+    "nasjon": "CZE",
+    "fis_poeng": "73.34",
+    "startet": true
+   },
+   {
+    "startnummer": 70,
+    "navn": "SILVA Manex",
+    "nasjon": "BRA",
+    "fis_poeng": "74.07",
+    "startet": true
+   },
+   {
+    "startnummer": 74,
+    "navn": "DAVIES Joe",
+    "nasjon": "GBR",
+    "fis_poeng": "74.15",
+    "startet": true
+   },
+   {
+    "startnummer": 53,
+    "navn": "RITCHIE Graham",
+    "nasjon": "CAN",
+    "fis_poeng": "74.48",
+    "startet": true
+   },
+   {
+    "startnummer": 101,
+    "navn": "LEGIERSKI Przemyslaw",
+    "nasjon": "POL",
+    "fis_poeng": "75.78",
+    "startet": true
+   },
+   {
+    "startnummer": 67,
+    "navn": "CORREIA Matteo",
+    "nasjon": "FRA",
+    "fis_poeng": "76.83",
+    "startet": true
+   },
+   {
+    "startnummer": 68,
+    "navn": "ROOS Henri",
+    "nasjon": "EST",
+    "fis_poeng": "77.64",
+    "startet": true
+   },
+   {
+    "startnummer": 42,
+    "navn": "FOETTINGER Michael",
+    "nasjon": "AUT",
+    "fis_poeng": "80.65",
+    "startet": true
+   },
+   {
+    "startnummer": 47,
+    "navn": "ALGOTSSON Oskar",
+    "nasjon": "SWE",
+    "fis_poeng": "81.71",
+    "startet": true
+   },
+   {
+    "startnummer": 81,
+    "navn": "NURSBEKOV Yernar",
+    "nasjon": "KAZ",
+    "fis_poeng": "87.15",
+    "startet": true
+   },
+   {
+    "startnummer": 83,
+    "navn": "GRBOVIC Aleksandar",
+    "nasjon": "MNE",
+    "fis_poeng": "87.31",
+    "startet": true
+   },
+   {
+    "startnummer": 75,
+    "navn": "DAL FARRA Franco",
+    "nasjon": "ARG",
+    "fis_poeng": "90.48",
+    "startet": true
+   },
+   {
+    "startnummer": 88,
+    "navn": "DESLOGES Mathis",
+    "nasjon": "FRA",
+    "fis_poeng": "90.64",
+    "startet": true
+   },
+   {
+    "startnummer": 90,
+    "navn": "DE CAMPO Seve",
+    "nasjon": "AUS",
+    "fis_poeng": "104.69",
+    "startet": true
+   },
+   {
+    "startnummer": 86,
+    "navn": "UNN Albert",
+    "nasjon": "EST",
+    "fis_poeng": "104.93",
+    "startet": true
+   },
+   {
+    "startnummer": 96,
+    "navn": "SPORN Tine",
+    "nasjon": "SLO",
+    "fis_poeng": "106.80",
+    "startet": true
+   },
+   {
+    "startnummer": 91,
+    "navn": "MURATBEKOV Amirgali",
+    "nasjon": "KAZ",
+    "fis_poeng": "113.95",
+    "startet": true
+   },
+   {
+    "startnummer": 85,
+    "navn": "MATIKANOV Mario",
+    "nasjon": "BUL",
+    "fis_poeng": "116.47",
+    "startet": true
+   },
+   {
+    "startnummer": 84,
+    "navn": "POUTOT Mathis",
+    "nasjon": "BEL",
+    "fis_poeng": "119.07",
+    "startet": true
+   },
+   {
+    "startnummer": 80,
+    "navn": "WALKER-BROOSE Bentley",
+    "nasjon": "AUS",
+    "fis_poeng": "121.66",
+    "startet": true
+   },
+   {
+    "startnummer": 78,
+    "navn": "SKENDER Marko",
+    "nasjon": "CRO",
+    "fis_poeng": "124.02",
+    "startet": true
+   },
+   {
+    "startnummer": 98,
+    "navn": "MITKOV Kristiyan",
+    "nasjon": "BUL",
+    "fis_poeng": "130.36",
+    "startet": true
+   },
+   {
+    "startnummer": 87,
+    "navn": "KALNINS Davis",
+    "nasjon": "LAT",
+    "fis_poeng": "139.45",
+    "startet": true
+   },
+   {
+    "startnummer": 95,
+    "navn": "STVRTECKY Jakub",
+    "nasjon": "CZE",
+    "fis_poeng": "143.03",
+    "startet": true
+   },
+   {
+    "startnummer": 92,
+    "navn": "KLIMIN Olzhas",
+    "nasjon": "KAZ",
+    "fis_poeng": "150.90",
+    "startet": true
+   },
+   {
+    "startnummer": 89,
+    "navn": "ERIC Strahinja",
+    "nasjon": "BIH",
+    "fis_poeng": "151.31",
+    "startet": true
+   },
+   {
+    "startnummer": 94,
+    "navn": "TURLYBEKULY Nartay",
+    "nasjon": "KAZ",
+    "fis_poeng": "153.26",
+    "startet": true
+   },
+   {
+    "startnummer": 93,
+    "navn": "MILOSAVLJEVIC Milos",
+    "nasjon": "SRB",
+    "fis_poeng": "231.31",
+    "startet": true
+   },
+   {
+    "startnummer": 97,
+    "navn": "JADA Stavre",
+    "nasjon": "MKD",
+    "fis_poeng": "254.70",
+    "startet": true
+   },
+   {
+    "startnummer": 45,
+    "navn": "SIMENC Miha",
+    "nasjon": "SLO",
+    "fis_poeng": "274.68",
+    "startet": true
+   },
+   {
+    "startnummer": 32,
+    "navn": "CLUGNET James",
+    "nasjon": "GBR",
+    "fis_poeng": null,
+    "startet": false
+   }
+  ]
+ },
+ "langrenn_neste_renn": {
+  "sted": "Les Rousses (FRA)",
+  "datoer": "2027-01-01 til 2027-01-03",
+  "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027",
+  "metode": "WebSearch, deretter WebFetch",
+  "forventet_antall": null,
+  "hentet_antall": 8,
+  "feilmeldinger": [],
+  "startlister_ute": false,
+  "merknader": [
+   "Ingen startlister vises på arrangementssiden. Rennsidene 52111, 52113 og 52115 ble åpnet og viser \"No results found for this competition.\" De fem andre rennsidene ble ikke åpnet.",
+   "WebFetch kan gi lagrede kopier som er flere dager gamle. En ny startliste kan derfor bli oversett.",
+   "Tiden 02:15 for kvinnenes sprintfinale er gjengitt slik siden viser den; den er trolig feil hos FIS (14:15?)."
+  ],
+  "rader": [
+   {
+    "dato": "2027-01-01",
+    "tid": "11:45",
+    "codex": "0581",
+    "kjonn": "K",
+    "renn": "1,3 km sprintkvalifisering klassisk",
+    "raceid": 52110,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52110",
+    "rennside_apnet": false,
+    "kopi_hentet": null
+   },
+   {
+    "dato": "2027-01-01",
+    "tid": "11:45",
+    "codex": "0024",
+    "kjonn": "M",
+    "renn": "1,3 km sprintkvalifisering klassisk",
+    "raceid": 52111,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52111",
+    "rennside_apnet": true,
+    "kopi_hentet": "2026-12-15 10:42 UTC (lagret kopi)"
+   },
+   {
+    "dato": "2027-01-01",
+    "tid": "02:15",
+    "codex": "0026",
+    "kjonn": "K",
+    "renn": "1,3 km sprintfinale klassisk",
+    "raceid": 52113,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113",
+    "rennside_apnet": true,
+    "kopi_hentet": "2026-12-12 17:50 UTC (lagret kopi)"
+   },
+   {
+    "dato": "2027-01-01",
+    "tid": "14:15",
+    "codex": "0025",
+    "kjonn": "M",
+    "renn": "1,3 km sprintfinale klassisk",
+    "raceid": 52112,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112",
+    "rennside_apnet": false,
+    "kopi_hentet": null
+   },
+   {
+    "dato": "2027-01-02",
+    "tid": "10:25",
+    "codex": "0027",
+    "kjonn": "K",
+    "renn": "20 km fellesstart klassisk",
+    "raceid": 52114,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52114",
+    "rennside_apnet": false,
+    "kopi_hentet": null
+   },
+   {
+    "dato": "2027-01-02",
+    "tid": "14:15",
+    "codex": "0028",
+    "kjonn": "M",
+    "renn": "20 km fellesstart klassisk",
+    "raceid": 52115,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52115",
+    "rennside_apnet": true,
+    "kopi_hentet": "ikke oppgitt av verktøyet"
+   },
+   {
+    "dato": "2027-01-03",
+    "tid": "13:20",
+    "codex": "0029",
+    "kjonn": "K",
+    "renn": "15 km jaktstart fri",
+    "raceid": 52116,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52116",
+    "rennside_apnet": false,
+    "kopi_hentet": null
+   },
+   {
+    "dato": "2027-01-03",
+    "tid": "15:30",
+    "codex": "0030",
+    "kjonn": "M",
+    "renn": "15 km jaktstart fri",
+    "raceid": 52117,
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52117",
+    "rennside_apnet": false,
+    "kopi_hentet": null
+   }
+  ]
+ },
+ "skiskyting": {
+  "renn": "Herrer 10 km sprint, Le Grand-Bornand, 2026-12-11",
+  "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP03SMSP",
+  "metode": "Innebygd nettleser (Claude_Browser) med flere trykk på «View more»",
+  "forventet_antall": 105,
+  "hentet_antall": 105,
+  "forsok": [
+   {
+    "metode": "WebFetch direkte",
+    "hentet_antall": 0
+   },
+   {
+    "metode": "WebFetch etter WebSearch",
+    "hentet_antall": 10
+   },
+   {
+    "metode": "Innebygd nettleser",
+    "hentet_antall": 105
+   }
+  ],
+  "feilmeldinger": [
+   "{\"error_type\":\"PROVENANCE_REQUIRED\",\"source\":\"target\",\"message\":\"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again.\"}",
+   "ref is stale (element removed): ref_289"
+  ],
+  "merknader": [
+   "Den siste feilen er ufarlig: knappen «View more» forsvant da hele lista var vist.",
+   "Starttidene er slik nettleseren viste dem (14:15:30 for nr. 1). WebFetch viste samme liste én time tidligere (13:15:30), trolig UTC.",
+   "Nettleseren krever at Claude-appen er åpen og på nett på Henriks maskin."
+  ],
+  "rader": [
+   {
+    "startnummer": 1,
+    "navn": "KARLIK Mikulas",
+    "nasjon": "CZE",
+    "starttid": "14:15:30"
+   },
+   {
+    "startnummer": 2,
+    "navn": "NORDGREN Melker",
+    "nasjon": "SWE",
+    "starttid": "14:16:00"
+   },
+   {
+    "startnummer": 3,
+    "navn": "CRNKOVIC Kresimir",
+    "nasjon": "CRO",
+    "starttid": "14:16:30"
+   },
+   {
+    "startnummer": 4,
+    "navn": "BRAUNHOFER Patrick",
+    "nasjon": "ITA",
+    "starttid": "14:17:00"
+   },
+   {
+    "startnummer": 5,
+    "navn": "CERVENKA Vaclav",
+    "nasjon": "USA",
+    "starttid": "14:17:30"
+   },
+   {
+    "startnummer": 6,
+    "navn": "BORGULA Jakub",
+    "nasjon": "SVK",
+    "starttid": "14:18:00"
+   },
+   {
+    "startnummer": 7,
+    "navn": "FINELLO Jeremy",
+    "nasjon": "SUI",
+    "starttid": "14:18:30"
+   },
+   {
+    "startnummer": 8,
+    "navn": "SHAMAEV Dmitrii",
+    "nasjon": "ROU",
+    "starttid": "14:19:00"
+   },
+   {
+    "startnummer": 9,
+    "navn": "PLANKO Lovro",
+    "nasjon": "SLO",
+    "starttid": "14:19:30"
+   },
+   {
+    "startnummer": 10,
+    "navn": "KAISER Simon",
+    "nasjon": "GER",
+    "starttid": "14:20:00"
+   },
+   {
+    "startnummer": 11,
+    "navn": "JEFFERIES Jacques",
+    "nasjon": "GBR",
+    "starttid": "14:20:30"
+   },
+   {
+    "startnummer": 12,
+    "navn": "BORKOVSKYI Bohdan",
+    "nasjon": "UKR",
+    "starttid": "14:21:00"
+   },
+   {
+    "startnummer": 13,
+    "navn": "ILIEV Vladimir",
+    "nasjon": "BUL",
+    "starttid": "14:21:30"
+   },
+   {
+    "startnummer": 14,
+    "navn": "HARJULA Tuomas",
+    "nasjon": "FIN",
+    "starttid": "14:22:00"
+   },
+   {
+    "startnummer": 15,
+    "navn": "DYUSSENOV Asset",
+    "nasjon": "KAZ",
+    "starttid": "14:22:30"
+   },
+   {
+    "startnummer": 16,
+    "navn": "FILLON MAILLET Quentin",
+    "nasjon": "FRA",
+    "starttid": "14:23:00"
+   },
+   {
+    "startnummer": 17,
+    "navn": "KEHVA Mark-Markos",
+    "nasjon": "EST",
+    "starttid": "14:23:30"
+   },
+   {
+    "startnummer": 18,
+    "navn": "HORNIG Vitezslav",
+    "nasjon": "CZE",
+    "starttid": "14:24:00"
+   },
+   {
+    "startnummer": 19,
+    "navn": "UNTERWEGER Dominic",
+    "nasjon": "AUT",
+    "starttid": "14:24:30"
+   },
+   {
+    "startnummer": 20,
+    "navn": "CLAUDE Fabien",
+    "nasjon": "FRA",
+    "starttid": "14:25:00"
+   },
+   {
+    "startnummer": 21,
+    "navn": "RASTORGUJEVS Andrejs",
+    "nasjon": "LAT",
+    "starttid": "14:25:30"
+   },
+   {
+    "startnummer": 22,
+    "navn": "STALDER Sebastian",
+    "nasjon": "SUI",
+    "starttid": "14:26:00"
+   },
+   {
+    "startnummer": 23,
+    "navn": "GUNKA Jan",
+    "nasjon": "POL",
+    "starttid": "14:26:30"
+   },
+   {
+    "startnummer": 24,
+    "navn": "GIACOMEL Tommaso",
+    "nasjon": "ITA",
+    "starttid": "14:27:00"
+   },
+   {
+    "startnummer": 25,
+    "navn": "MAGAZEEV Pavel",
+    "nasjon": "MDA",
+    "starttid": "14:27:30"
+   },
+   {
+    "startnummer": 26,
+    "navn": "MANDZYN Vitalii",
+    "nasjon": "UKR",
+    "starttid": "14:28:00"
+   },
+   {
+    "startnummer": 27,
+    "navn": "FAK Jakov",
+    "nasjon": "SLO",
+    "starttid": "14:28:30"
+   },
+   {
+    "startnummer": 28,
+    "navn": "LANGER Thierry",
+    "nasjon": "BEL",
+    "starttid": "14:29:00"
+   },
+   {
+    "startnummer": 29,
+    "navn": "SIIMER Kristo",
+    "nasjon": "EST",
+    "starttid": "14:29:30"
+   },
+   {
+    "startnummer": 30,
+    "navn": "STROLIA Vytautas",
+    "nasjon": "LTU",
+    "starttid": "14:30:00"
+   },
+   {
+    "startnummer": 31,
+    "navn": "NELIN Jesper",
+    "nasjon": "SWE",
+    "starttid": "14:30:30"
+   },
+   {
+    "startnummer": 32,
+    "navn": "KRCMAR Michal",
+    "nasjon": "CZE",
+    "starttid": "14:31:00"
+   },
+   {
+    "startnummer": 33,
+    "navn": "GERMAIN Maxime",
+    "nasjon": "USA",
+    "starttid": "14:31:30"
+   },
+   {
+    "startnummer": 34,
+    "navn": "ROMANIN Nicola",
+    "nasjon": "ITA",
+    "starttid": "14:32:00"
+   },
+   {
+    "startnummer": 35,
+    "navn": "BIRKENTALS Renars",
+    "nasjon": "LAT",
+    "starttid": "14:32:30"
+   },
+   {
+    "startnummer": 36,
+    "navn": "PIDRUCHNYI Dmytro",
+    "nasjon": "UKR",
+    "starttid": "14:33:00"
+   },
+   {
+    "startnummer": 37,
+    "navn": "HIIDENSALO Olli",
+    "nasjon": "FIN",
+    "starttid": "14:33:30"
+   },
+   {
+    "startnummer": 38,
+    "navn": "BRANDT Viktor",
+    "nasjon": "SWE",
+    "starttid": "14:34:00"
+   },
+   {
+    "startnummer": 39,
+    "navn": "REES Roman",
+    "nasjon": "GER",
+    "starttid": "14:34:30"
+   },
+   {
+    "startnummer": 40,
+    "navn": "SAMUELSSON Sebastian",
+    "nasjon": "SWE",
+    "starttid": "14:35:00"
+   },
+   {
+    "startnummer": 41,
+    "navn": "MATKO Martin",
+    "nasjon": "SVK",
+    "starttid": "14:35:30"
+   },
+   {
+    "startnummer": 42,
+    "navn": "NAWRATH Philipp",
+    "nasjon": "GER",
+    "starttid": "14:36:00"
+   },
+   {
+    "startnummer": 43,
+    "navn": "KIREYEV Vladislav",
+    "nasjon": "KAZ",
+    "starttid": "14:36:30"
+   },
+   {
+    "startnummer": 44,
+    "navn": "WRIGHT Campbell",
+    "nasjon": "USA",
+    "starttid": "14:37:00"
+   },
+   {
+    "startnummer": 45,
+    "navn": "ZAHKNA Rene",
+    "nasjon": "EST",
+    "starttid": "14:37:30"
+   },
+   {
+    "startnummer": 46,
+    "navn": "STRELOW Justus",
+    "nasjon": "GER",
+    "starttid": "14:38:00"
+   },
+   {
+    "startnummer": 47,
+    "navn": "INVENIUS Otto",
+    "nasjon": "FIN",
+    "starttid": "14:38:30"
+   },
+   {
+    "startnummer": 48,
+    "navn": "CLAUDE Emilien",
+    "nasjon": "FRA",
+    "starttid": "14:39:00"
+   },
+   {
+    "startnummer": 49,
+    "navn": "LESIUK Taras",
+    "nasjon": "UKR",
+    "starttid": "14:39:30"
+   },
+   {
+    "startnummer": 50,
+    "navn": "PONSILUOMA Martin",
+    "nasjon": "SWE",
+    "starttid": "14:40:00"
+   },
+   {
+    "startnummer": 51,
+    "navn": "GALICA Grzegorz",
+    "nasjon": "POL",
+    "starttid": "14:40:30"
+   },
+   {
+    "startnummer": 52,
+    "navn": "FREY Isak Leknes",
+    "nasjon": "NOR",
+    "starttid": "14:41:00"
+   },
+   {
+    "startnummer": 53,
+    "navn": "CLAUDE Florent",
+    "nasjon": "BEL",
+    "starttid": "14:41:30"
+   },
+   {
+    "startnummer": 54,
+    "navn": "ULDAL Martin",
+    "nasjon": "NOR",
+    "starttid": "14:42:00"
+   },
+   {
+    "startnummer": 55,
+    "navn": "JAKOB Patrick",
+    "nasjon": "AUT",
+    "starttid": "14:42:30"
+   },
+   {
+    "startnummer": 56,
+    "navn": "PATUREL Gaetan",
+    "nasjon": "FRA",
+    "starttid": "14:43:00"
+   },
+   {
+    "startnummer": 57,
+    "navn": "BADACZ Konrad",
+    "nasjon": "POL",
+    "starttid": "14:43:30"
+   },
+   {
+    "startnummer": 58,
+    "navn": "LAEGREID Sturla Holm",
+    "nasjon": "NOR",
+    "starttid": "14:44:00"
+   },
+   {
+    "startnummer": 59,
+    "navn": "ZENI Elia",
+    "nasjon": "ITA",
+    "starttid": "14:44:30"
+   },
+   {
+    "startnummer": 60,
+    "navn": "HORN Philipp",
+    "nasjon": "GER",
+    "starttid": "14:45:00"
+   },
+   {
+    "startnummer": 61,
+    "navn": "MIKYSKA Tomas",
+    "nasjon": "CZE",
+    "starttid": "14:45:30"
+   },
+   {
+    "startnummer": 62,
+    "navn": "HEDEGART Einar",
+    "nasjon": "NOR",
+    "starttid": "14:46:00"
+   },
+   {
+    "startnummer": 63,
+    "navn": "PIRCHER Christoph",
+    "nasjon": "ITA",
+    "starttid": "14:46:30"
+   },
+   {
+    "startnummer": 64,
+    "navn": "CHRISTIANSEN Vetle Sjaastad",
+    "nasjon": "NOR",
+    "starttid": "14:47:00"
+   },
+   {
+    "startnummer": 65,
+    "navn": "MUELLAUER Fabian",
+    "nasjon": "AUT",
+    "starttid": "14:47:30"
+   },
+   {
+    "startnummer": 66,
+    "navn": "PERROT Eric",
+    "nasjon": "FRA",
+    "starttid": "14:48:00"
+   },
+   {
+    "startnummer": 67,
+    "navn": "BURKHALTER Joscha",
+    "nasjon": "SUI",
+    "starttid": "14:48:30"
+   },
+   {
+    "startnummer": 68,
+    "navn": "BOTN Johan-Olav Smoerdal",
+    "nasjon": "NOR",
+    "starttid": "14:49:00"
+   },
+   {
+    "startnummer": 69,
+    "navn": "VASILEV Konstantin",
+    "nasjon": "BUL",
+    "starttid": "14:49:30"
+   },
+   {
+    "startnummer": 70,
+    "navn": "LOMBARDOT Oscar",
+    "nasjon": "FRA",
+    "starttid": "14:50:00"
+   },
+   {
+    "startnummer": 71,
+    "navn": "COLTEA George",
+    "nasjon": "ROU",
+    "starttid": "14:50:30"
+   },
+   {
+    "startnummer": 72,
+    "navn": "HASLINGER Lukas",
+    "nasjon": "AUT",
+    "starttid": "14:51:00"
+   },
+   {
+    "startnummer": 73,
+    "navn": "SEPPALA Tero",
+    "nasjon": "FIN",
+    "starttid": "14:51:30"
+   },
+   {
+    "startnummer": 74,
+    "navn": "KULBIN Jakob",
+    "nasjon": "EST",
+    "starttid": "14:52:00"
+   },
+   {
+    "startnummer": 75,
+    "navn": "HEIKKINEN Arttu",
+    "nasjon": "FIN",
+    "starttid": "14:52:30"
+   },
+   {
+    "startnummer": 76,
+    "navn": "ZAWOL Marcin",
+    "nasjon": "POL",
+    "starttid": "14:53:00"
+   },
+   {
+    "startnummer": 77,
+    "navn": "PUCHIANU Cornel",
+    "nasjon": "ROU",
+    "starttid": "14:53:30"
+   },
+   {
+    "startnummer": 78,
+    "navn": "BONACCI Vincent",
+    "nasjon": "USA",
+    "starttid": "14:54:00"
+   },
+   {
+    "startnummer": 79,
+    "navn": "HAK Petr",
+    "nasjon": "CZE",
+    "starttid": "14:54:30"
+   },
+   {
+    "startnummer": 80,
+    "navn": "BIONAZ Didier",
+    "nasjon": "ITA",
+    "starttid": "14:55:00"
+   },
+   {
+    "startnummer": 81,
+    "navn": "LINDKVIST-FLOETTEN Philip",
+    "nasjon": "SWE",
+    "starttid": "14:55:30"
+   },
+   {
+    "startnummer": 82,
+    "navn": "PATRIJUKS Aleksandrs",
+    "nasjon": "LAT",
+    "starttid": "14:56:00"
+   },
+   {
+    "startnummer": 83,
+    "navn": "TODEV Blagoy",
+    "nasjon": "BUL",
+    "starttid": "14:56:30"
+   },
+   {
+    "startnummer": 84,
+    "navn": "PFUND Leonhard",
+    "nasjon": "GER",
+    "starttid": "14:57:00"
+   },
+   {
+    "startnummer": 85,
+    "navn": "DOVZAN Miha",
+    "nasjon": "SLO",
+    "starttid": "14:57:30"
+   },
+   {
+    "startnummer": 86,
+    "navn": "ADAMOV Simon",
+    "nasjon": "SVK",
+    "starttid": "14:58:00"
+   },
+   {
+    "startnummer": 87,
+    "navn": "JOHNSTON Gavin",
+    "nasjon": "CAN",
+    "starttid": "14:58:30"
+   },
+   {
+    "startnummer": 88,
+    "navn": "GROSELJ SIMIC Ruj",
+    "nasjon": "SLO",
+    "starttid": "14:59:00"
+   },
+   {
+    "startnummer": 89,
+    "navn": "LAPSHIN Timofei",
+    "nasjon": "KOR",
+    "starttid": "14:59:30"
+   },
+   {
+    "startnummer": 90,
+    "navn": "OJIMA Kiyomasa",
+    "nasjon": "JPN",
+    "starttid": "15:00:00"
+   },
+   {
+    "startnummer": 91,
+    "navn": "YAMAMOTO Masaharu",
+    "nasjon": "JPN",
+    "starttid": "15:00:30"
+   },
+   {
+    "startnummer": 92,
+    "navn": "CIGAK Nikita",
+    "nasjon": "LTU",
+    "starttid": "15:01:00"
+   },
+   {
+    "startnummer": 93,
+    "navn": "FLEMING Jasper",
+    "nasjon": "CAN",
+    "starttid": "15:01:30"
+   },
+   {
+    "startnummer": 94,
+    "navn": "KOCH Will",
+    "nasjon": "USA",
+    "starttid": "15:02:00"
+   },
+   {
+    "startnummer": 95,
+    "navn": "FOMIN Maksim",
+    "nasjon": "LTU",
+    "starttid": "15:02:30"
+   },
+   {
+    "startnummer": 96,
+    "navn": "MACKELS Marek",
+    "nasjon": "BEL",
+    "starttid": "15:03:00"
+   },
+   {
+    "startnummer": 97,
+    "navn": "MUKHIN Alexandr",
+    "nasjon": "KAZ",
+    "starttid": "15:03:30"
+   },
+   {
+    "startnummer": 98,
+    "navn": "CHOI Dujin",
+    "nasjon": "KOR",
+    "starttid": "15:04:00"
+   },
+   {
+    "startnummer": 99,
+    "navn": "MAKAROV Maksim",
+    "nasjon": "MDA",
+    "starttid": "15:04:30"
+   },
+   {
+    "startnummer": 100,
+    "navn": "PACAL James",
+    "nasjon": "SUI",
+    "starttid": "15:05:00"
+   },
+   {
+    "startnummer": 101,
+    "navn": "URS Horia",
+    "nasjon": "ROU",
+    "starttid": "15:05:30"
+   },
+   {
+    "startnummer": 102,
+    "navn": "ZASHEV Vasil",
+    "nasjon": "BUL",
+    "starttid": "15:06:00"
+   },
+   {
+    "startnummer": 103,
+    "navn": "STRUM Matthew",
+    "nasjon": "CAN",
+    "starttid": "15:06:30"
+   },
+   {
+    "startnummer": 104,
+    "navn": "BENSON Graham",
+    "nasjon": "GBR",
+    "starttid": "15:07:00"
+   },
+   {
+    "startnummer": 105,
+    "navn": "FRISK Emil",
+    "nasjon": "DEN",
+    "starttid": "15:07:30"
+   }
+  ]
+ }
+}
